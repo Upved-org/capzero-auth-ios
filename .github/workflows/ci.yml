@@ -1,0 +1,16 @@
+name: Check the Swift example
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build and test in an iOS simulator
+        run: |
+          set -eu
+          device=$(xcrun simctl list devices available -j | python3 -c 'import json,sys; print(next(d["udid"] for k,items in json.load(sys.stdin)["devices"].items() if ".iOS-" in k for d in items if d["name"].startswith("iPhone")))')
+          xcodebuild test -project CustomerLogin.xcodeproj -scheme CustomerLogin -destination "id=$device" -parallel-testing-enabled NO

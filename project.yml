@@ -1,0 +1,52 @@
+name: CustomerLogin
+options:
+  deploymentTarget: { iOS: "17.4" }
+packages:
+  AppAuth:
+    url: https://github.com/openid/AppAuth-iOS
+    revision: a972daac82d449d58ab119e91c68153e29ddac33
+targets:
+  CustomerLogin:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    dependencies: [{ package: AppAuth, product: AppAuthCore }]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.customerlogin
+        GENERATE_INFOPLIST_FILE: YES
+        AUTH_HOST: signin.example.com
+        AUTH_CLIENT: example-client
+        AUTH_RESOURCE_HOST: api.example.com
+        AUTH_RESOURCE_PATH: /api/me
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+    info:
+      path: Info.plist
+      properties:
+        AuthHost: $(AUTH_HOST)
+        AuthClient: $(AUTH_CLIENT)
+        ResourceHost: $(AUTH_RESOURCE_HOST)
+        ResourcePath: $(AUTH_RESOURCE_PATH)
+        UILaunchScreen: {}
+    entitlements:
+      path: CustomerLogin.entitlements
+      properties:
+        com.apple.developer.associated-domains:
+          - applinks:$(AUTH_HOST)
+          - webcredentials:$(AUTH_HOST)
+  CustomerLoginUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies: [{ target: CustomerLogin }]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.customerlogin.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  CustomerLogin:
+    build:
+      targets:
+        CustomerLogin: all
+    test:
+      targets: [CustomerLoginUITests]

@@ -1,0 +1,442 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		23D3F6F24217740852044C5B /* AccountApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BECFCD940E3B9B1881CFD24 /* AccountApp.swift */; };
+		64E9A1B90E1695180293022C /* Account.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A7D47C8E718FF385F171E7D /* Account.swift */; };
+		B2F33593E710AE71F75F12C0 /* AppAuthCore in Frameworks */ = {isa = PBXBuildFile; productRef = DAD71E734BC7D098D09DD719 /* AppAuthCore */; };
+		EB451669D98927C4495112A7 /* CredentialStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC807163E285C36766D58DAA /* CredentialStore.swift */; };
+		FE33F99ECE7DF0338FECCC06 /* CustomerLoginTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C55AF4311C40061BA6107E2 /* CustomerLoginTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		36040EC713395D72B3118498 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B5B3E7B88F8ECAAD55ED0A6F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CB4927A41636A42D3723CF05;
+			remoteInfo = CustomerLogin;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1A7D47C8E718FF385F171E7D /* Account.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account.swift; sourceTree = "<group>"; };
+		1BECFCD940E3B9B1881CFD24 /* AccountApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountApp.swift; sourceTree = "<group>"; };
+		6C55AF4311C40061BA6107E2 /* CustomerLoginTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomerLoginTests.swift; sourceTree = "<group>"; };
+		B552E86E66FA770AEFF4D722 /* CustomerLogin.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CustomerLogin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC807163E285C36766D58DAA /* CredentialStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CredentialStore.swift; sourceTree = "<group>"; };
+		C29DD9D3B55D11CE5FEA7D0B /* CustomerLoginUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CustomerLoginUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0A6893A6A81A792AFEBC0E6D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2F33593E710AE71F75F12C0 /* AppAuthCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2F144D4826A0F62E0A51491D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B552E86E66FA770AEFF4D722 /* CustomerLogin.app */,
+				C29DD9D3B55D11CE5FEA7D0B /* CustomerLoginUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		398A7E0C3AF389290329F14A = {
+			isa = PBXGroup;
+			children = (
+				3DFAC7CC2BBFBAE5BFCC3CBE /* Sources */,
+				BBABB736ADA823D3EB8E86B2 /* UITests */,
+				2F144D4826A0F62E0A51491D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3DFAC7CC2BBFBAE5BFCC3CBE /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1A7D47C8E718FF385F171E7D /* Account.swift */,
+				1BECFCD940E3B9B1881CFD24 /* AccountApp.swift */,
+				BC807163E285C36766D58DAA /* CredentialStore.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		BBABB736ADA823D3EB8E86B2 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				6C55AF4311C40061BA6107E2 /* CustomerLoginTests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CB4927A41636A42D3723CF05 /* CustomerLogin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C9CCFF8F1D646B97C92C0B58 /* Build configuration list for PBXNativeTarget "CustomerLogin" */;
+			buildPhases = (
+				0F0FB55BE56F46E1902DF185 /* Sources */,
+				0A6893A6A81A792AFEBC0E6D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CustomerLogin;
+			packageProductDependencies = (
+				DAD71E734BC7D098D09DD719 /* AppAuthCore */,
+			);
+			productName = CustomerLogin;
+			productReference = B552E86E66FA770AEFF4D722 /* CustomerLogin.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E7213142F32774ABF069521E /* CustomerLoginUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2FB8EFD76407D3D2AFF466B8 /* Build configuration list for PBXNativeTarget "CustomerLoginUITests" */;
+			buildPhases = (
+				90D558B971F61CA918B7809A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FCBC00D9594A9FD3127D2AD7 /* PBXTargetDependency */,
+			);
+			name = CustomerLoginUITests;
+			packageProductDependencies = (
+			);
+			productName = CustomerLoginUITests;
+			productReference = C29DD9D3B55D11CE5FEA7D0B /* CustomerLoginUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B5B3E7B88F8ECAAD55ED0A6F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					E7213142F32774ABF069521E = {
+						TestTargetID = CB4927A41636A42D3723CF05;
+					};
+				};
+			};
+			buildConfigurationList = 50B844239B37FFEE3B48D409 /* Build configuration list for PBXProject "CustomerLogin" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 398A7E0C3AF389290329F14A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4AFDEBF3F5F8C1A3851A7275 /* XCRemoteSwiftPackageReference "AppAuth-iOS" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2F144D4826A0F62E0A51491D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CB4927A41636A42D3723CF05 /* CustomerLogin */,
+				E7213142F32774ABF069521E /* CustomerLoginUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0F0FB55BE56F46E1902DF185 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64E9A1B90E1695180293022C /* Account.swift in Sources */,
+				23D3F6F24217740852044C5B /* AccountApp.swift in Sources */,
+				EB451669D98927C4495112A7 /* CredentialStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		90D558B971F61CA918B7809A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE33F99ECE7DF0338FECCC06 /* CustomerLoginTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FCBC00D9594A9FD3127D2AD7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CB4927A41636A42D3723CF05 /* CustomerLogin */;
+			targetProxy = 36040EC713395D72B3118498 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4517FF434677E87C4086A219 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				AUTH_CLIENT = "example-client";
+				AUTH_HOST = signin.example.com;
+				AUTH_RESOURCE_HOST = api.example.com;
+				AUTH_RESOURCE_PATH = /api/me;
+				CODE_SIGN_ENTITLEMENTS = CustomerLogin.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.customerlogin;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6C0EF1F62070E6F07B910F8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		74443408B32415C6B39832E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				AUTH_CLIENT = "example-client";
+				AUTH_HOST = signin.example.com;
+				AUTH_RESOURCE_HOST = api.example.com;
+				AUTH_RESOURCE_PATH = /api/me;
+				CODE_SIGN_ENTITLEMENTS = CustomerLogin.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.customerlogin;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C8C4589835493360E318D600 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.customerlogin.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CustomerLogin;
+			};
+			name = Debug;
+		};
+		D99AC69EA6DFBE8F6A84D5D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.customerlogin.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CustomerLogin;
+			};
+			name = Release;
+		};
+		F03F1D0EBC79508EE6AA4BAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2FB8EFD76407D3D2AFF466B8 /* Build configuration list for PBXNativeTarget "CustomerLoginUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C8C4589835493360E318D600 /* Debug */,
+				D99AC69EA6DFBE8F6A84D5D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		50B844239B37FFEE3B48D409 /* Build configuration list for PBXProject "CustomerLogin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C0EF1F62070E6F07B910F8A /* Debug */,
+				F03F1D0EBC79508EE6AA4BAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C9CCFF8F1D646B97C92C0B58 /* Build configuration list for PBXNativeTarget "CustomerLogin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74443408B32415C6B39832E8 /* Debug */,
+				4517FF434677E87C4086A219 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4AFDEBF3F5F8C1A3851A7275 /* XCRemoteSwiftPackageReference "AppAuth-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/openid/AppAuth-iOS";
+			requirement = {
+				kind = revision;
+				revision = a972daac82d449d58ab119e91c68153e29ddac33;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DAD71E734BC7D098D09DD719 /* AppAuthCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4AFDEBF3F5F8C1A3851A7275 /* XCRemoteSwiftPackageReference "AppAuth-iOS" */;
+			productName = AppAuthCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B5B3E7B88F8ECAAD55ED0A6F /* Project object */;
+}
